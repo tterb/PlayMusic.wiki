@@ -4,6 +4,7 @@
 ## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Information](https://github.com/JonSn0w/PlayMusic/wiki/Information)
 ## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Setup](https://github.com/JonSn0w/PlayMusic/wiki/Setup)
 ## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Features](https://github.com/JonSn0w/PlayMusic/wiki/Features)
-## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download](https://github.com/JonSn0w/PlayMusic/wiki/Download)
+## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download](https://github.com/JonSn0w/PlayMusic/wiki/Resources)
+## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download](https://github.com/JonSn0w/PlayMusic/releases)
 
 <br>
