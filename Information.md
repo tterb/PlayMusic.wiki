@@ -1,6 +1,8 @@
-<img title="" alt="Description" src="https://cloud.githubusercontent.com/assets/16360374/22623856/4459294c-eb1e-11e6-86e0-7a8392da4061.png" width="900"/>  
+<img src="https://cloud.githubusercontent.com/assets/16360374/22065825/ccf6e32c-dd3e-11e6-80bc-1a268700b5a3.png" height="200" width="450">
 <br>
-## <img title="" alt="Description" src="http://image.flaticon.com/icons/svg/149/149187.svg" height="30" align="absmiddle"/>&nbsp;&nbsp;DESCRIPTION:  
+
+<img title="" alt="Description" src="https://cloud.githubusercontent.com/assets/16360374/22623856/4459294c-eb1e-11e6-86e0-7a8392da4061.png" width="900"/>  
+
   This [Rainmeter](https://www.rainmeter.net/) skin is one that I have been looking for, as a Google Play Music user, for a long time.  
   The skin displays the Title, Artist, Album, and Album Artwork of the song being played, as well as the status of both the *shuffle* and *repeat* features on any one of its three style variants. Additionally, this package also features a built-in customizable visualizer as well as many smart functionalities to enhance user-experience, all of which can be configured via the skins settings menu. For specific information about each of these features, you can visit the [**Features**](https://github.com/JonSn0w/PlayMusic/wiki/Features) page of the PlayMusic wiki.  
 
