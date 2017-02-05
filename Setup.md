@@ -1,7 +1,7 @@
 <img src="https://cloud.githubusercontent.com/assets/16360374/22065825/ccf6e32c-dd3e-11e6-80bc-1a268700b5a3.png" height="200" width="450">
 <br>
 
-# <img title="" alt="Setup" src="https://cloud.githubusercontent.com/assets/16360374/21559954/53f864ec-ce0b-11e6-9ae7-1e20a8ad7fcf.png" height="45" align="absmiddle"/>&nbsp;SETUP:  
+<img title="" alt="Setup" src="https://cloud.githubusercontent.com/assets/16360374/22623857/445972e4-eb1e-11e6-9608-fce5c7d4f52d.png" width="900" />    
 
   1. If you haven't already, the first step is to install [**Google Play Music Desktop Player**](http://www.googleplaymusicdesktopplayer.com/).    
   
