@@ -1,4 +1,4 @@
-<img src="https://cloud.githubusercontent.com/assets/16360374/22065825/ccf6e32c-dd3e-11e6-80bc-1a268700b5a3.png" height="200" width="450">
+<img title="" alt="Description" src="https://cloud.githubusercontent.com/assets/16360374/22623856/4459294c-eb1e-11e6-86e0-7a8392da4061.png" width="900"/>  
 <br>
 ## <img title="" alt="Description" src="http://image.flaticon.com/icons/svg/149/149187.svg" height="30" align="absmiddle"/>&nbsp;&nbsp;DESCRIPTION:  
   This [Rainmeter](https://www.rainmeter.net/) skin is one that I have been looking for, as a Google Play Music user, for a long time.  
